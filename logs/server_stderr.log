@@ -1,0 +1,33 @@
+[12/19/26 21:28:15] INFO     Starting MCP server                transport.py:358
+                             'secure-orders' with transport                     
+                             'http' on                                          
+                             http://127.0.0.1:8765/mcp                          
+INFO:     Started server process [12]
+INFO:     Waiting for application startup.
+2026-12-19 21:28:15,544 server INFO StreamableHTTP session manager started
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+[12/19/26 21:28:16] INFO     Auth error returned:              middleware.py:202
+                             invalid_token (status=401)                         
+2026-12-19 21:28:18,271 server INFO HTTP Request: GET http://127.0.0.1:8766/shipments/NW-1002 "HTTP/1.0 200 OK"
+2026-12-19 21:28:21,111 server INFO HTTP Request: GET http://127.0.0.1:8766/shipments/NW-1002 "HTTP/1.0 200 OK"
+[12/19/26 21:28:27] Error calling tool 'issue_refund'                           
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-12-19 21:28:27,345 server INFO StreamableHTTP session manager shutting down
+INFO:     Application shutdown complete.
+INFO:     Finished server process [12]
+[12/19/26 21:28:28] INFO     Starting MCP server                transport.py:358
+                             'secure-orders' with transport                     
+                             'http' on                                          
+                             http://127.0.0.1:8765/mcp                          
+INFO:     Started server process [15]
+INFO:     Waiting for application startup.
+2026-12-19 21:28:28,159 server INFO StreamableHTTP session manager started
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-12-19 21:28:28,900 server INFO StreamableHTTP session manager shutting down
+INFO:     Application shutdown complete.
+INFO:     Finished server process [15]
